@@ -1,0 +1,37 @@
+name: tugas_praktikum_2
+description: "Tugas Praktikum 2 - TravelGo"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/banner.jpg
+    - assets/images/fotoica.jpeg
+    - assets/images/suite_room.jpg
+    - assets/images/villa_room.jpg
+    - assets/images/villa2_room.jpg
+    - assets/images/villa3_room.jpg
+    - assets/images/villa4_room.jpg
+    - assets/images/villa5_room.jpg
+    - assets/images/villa6_room.jpg
+    - assets/images/villa7_room.jpg
+    - assets/images/villa8_room.jpg
+    - assets/images/villa9_room.jpg
